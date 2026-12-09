@@ -1,0 +1,26 @@
+name: Trigger Cloudflare Pages deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-pages-deploy
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Pages build via deploy hook
+        env:
+          HOOK_URL: ${{ secrets.PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK_URL" ]; then
+            echo "PAGES_DEPLOY_HOOK secret is missing" >&2
+            exit 1
+          fi
+          curl -fsS -X POST -H "Content-Type: application/json" -d '{}' "$HOOK_URL"
