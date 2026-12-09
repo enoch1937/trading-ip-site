@@ -1,0 +1,85 @@
+body {
+    /***
+      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
+      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
+   ***/
+    //  background-color: white;
+    //  .content {
+    //   font-size: 14px;
+    //  }
+    //  h1 {
+    //   color: black;
+    //  }
+
+    // Widen content area (default is 700px)
+    // Widen the right sidebar (TOC / graph / backlinks)
+    --dg-sidebar-max-width: 420px;
+    --dg-graph-width: 340px;
+    --dg-content-max-width: 900px;
+    // Widen the left filetree (default 250px) - current: 420px
+    --dg-filetree-width: 420px;
+    --dg-filetree-min-width: 420px;
+}
+
+// Keep the right sidebar on-screen on mid-size displays. The base template only
+// moves it below the content below 1400px; with a wider content column that
+// leaves a band (~1401-1900px) where the fixed sidebar is pushed off-screen.
+// This mirrors the template's own <=1400px behaviour for that band.
+@media (min-width: 1401px) and (max-width: 1929px) {
+    .filetree-wrapper {
+        width: var(--dg-filetree-width);
+        justify-content: flex-start;
+    }
+
+    .content {
+        margin-left: max(
+            calc(var(--dg-filetree-min-width) + var(--dg-filetree-gap)),
+            calc((100vw - 900px) / 2)
+        );
+        margin-right: auto;
+        max-width: 900px;
+    }
+
+    .sidebar {
+        position: relative !important;
+        left: auto !important;
+        right: auto !important;
+        top: auto !important;
+        transform: none;
+        margin-top: 40px;
+        max-width: calc(100vw - 300px);
+        margin-left: calc(var(--dg-filetree-width) + 20px);
+        margin-right: 20px;
+        padding: 30px 0;
+        justify-content: space-between;
+        height: auto;
+        border-top: 1px solid var(--background-modifier-border, rgba(255,255,255,0.1));
+    }
+
+    .sidebar-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 40px;
+        height: auto;
+    }
+
+    .graph {
+        flex: 0 0 auto;
+    }
+
+    .backlinks {
+        flex: 1;
+        max-width: 300px;
+    }
+
+    .toc {
+        display: none;
+    }
+}
+// Keep the sidebar offset in sync with the widened filetree (base hardcodes 270px below 1400px)
+@media (min-width: 1001px) and (max-width: 1400px) {
+    .sidebar {
+        margin-left: calc(var(--dg-filetree-width) + 20px);
+    }
+}
