@@ -1,4 +1,4 @@
-﻿---
+---
 title: Trading IP
 permalink: /
 dg-publish: true
