@@ -83,3 +83,84 @@ body {
         margin-left: calc(var(--dg-filetree-width) + 20px);
     }
 }
+
+/* Claim form */
+.claim-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 640px;
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 12px;
+    background: var(--background-secondary);
+
+    label {
+        display: grid;
+        gap: 0.35rem;
+        font-weight: 600;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.7rem 0.8rem;
+        border: 1px solid var(--background-modifier-border);
+        border-radius: 8px;
+        background: var(--background-primary);
+        color: var(--text-normal);
+        font: inherit;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: 2px solid var(--interactive-accent);
+        outline-offset: 1px;
+    }
+
+    button {
+        justify-self: start;
+        padding: 0.7rem 1.2rem;
+        border: 0;
+        border-radius: 8px;
+        background: var(--interactive-accent);
+        color: var(--text-on-accent, #fff);
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+
+        &:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+    }
+
+    .hp {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+}
+
+.claim-status {
+    margin: 0;
+    min-height: 1.2em;
+    color: var(--text-muted);
+
+    &.success {
+        color: var(--color-green, #4caf50);
+    }
+
+    &.error {
+        color: var(--color-red, #ef5350);
+    }
+}
+
+/* Keep tables readable on narrow screens */
+.markdown-preview-view table {
+    display: table;
+    width: 100%;
+}
