@@ -28,12 +28,16 @@ export async function onRequestPost(context) {
   }
 
   const name = String(data.name || "").trim().slice(0, 80);
+  const email = String(data.email || "").trim().slice(0, 120);
   const account = String(data.account || "").trim().slice(0, 40);
   const contact = String(data.contact || "").trim().slice(0, 120);
   const note = String(data.note || "").trim().slice(0, 1000);
 
-  if (!name || !account || !contact) {
-    return json({ ok: false, error: "请填写称呼、MT5 账号和联系方式" }, 400);
+  if (!name || !email || !account) {
+    return json({ ok: false, error: "请填写称呼、Exness 注册邮箱和 MT5 账号" }, 400);
+  }
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+    return json({ ok: false, error: "邮箱格式不正确" }, 400);
   }
   if (!/^[0-9]{5,12}$/.test(account)) {
     return json({ ok: false, error: "MT5 账号格式不正确" }, 400);
@@ -49,15 +53,24 @@ export async function onRequestPost(context) {
   const ip = request.headers.get("cf-connecting-ip") || "unknown";
   const body = [
     `**称呼**：${name}`,
-    `**Exness MT5 账号**：${account}`,
-    `**联系方式**：${contact}`,
+    `**Exness 注册邮箱**：${email}`,
+    `**MT5 账号**：${account}`,
+    `**联系方式**：${contact || "-"}`,
     `**备注**：${note || "-"}`,
+    "",
+    "---",
+    "",
+    "**核对清单**",
+    "- [ ] Exness 后台 → Profile → Account → Client allocation check，用上面的邮箱查询",
+    "- [ ] 确认归属我的 partnership",
+    "- [ ] 运行 `python sign.py " + account + "` 签发授权码",
+    "- [ ] 回复用户授权码（邮箱：" + email + "）",
     "",
     `提交时间：${new Date().toISOString()}`,
     `IP：${ip}`,
     `UA：${ua}`,
     "",
-    "> 由 trading-ip.pages.dev 领取表单自动创建。请核对 Exness IB 归属后，通过填写的联系方式发送 .ex5。",
+    "> 由 trading-ip.pages.dev 领取表单自动创建。",
   ].join("\n");
 
   const res = await fetch(`https://api.github.com/repos/${repo}/issues`, {
