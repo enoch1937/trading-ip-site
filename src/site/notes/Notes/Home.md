@@ -1,22 +1,42 @@
----
-{"dg-publish":true,"permalink":"/","tags":["gardenEntry"],"dg-note-properties":{"dg-home":true}}
+﻿---
+title: Trading IP
+permalink: /
+dg-publish: true
+dg-home: true
+dgShowInlineTitle: false
+tags:
+  - gardenEntry
 ---
 
 # Trading IP
 
-Welcome to my trading corner of the internet.
+用价格行为做交易，也把交易里反复用到的动作写成 MT5 工具。
 
-I am a **price action trader** and **MQL5 developer**. I build trading tools for MetaTrader 5, publish some of them on the [MQL5 Market](https://www.mql5.com/en/market), and share what I learn along the way.
+我是 **Xuan Bin Wu（Enoch）**，一名价格行为交易者、MQL5 开发者。这里放我做的工具、使用说明，以及我真实在用的交易资源。
 
-## What I build
+## 我做的工具
 
-- **Price Action Draw Tool** — a hotkey drawing toolkit for MT5: structure lines, gap lines, trend lines, cross-chart synchronization, and crossing sound alerts. Get the free version or buy the full version on the Market.
-- More tools to come — trend indicators, session tools, and anything that makes reading charts easier.
+**Price Action Draw Tool** —— 为 MT5 设计的热键画线工具。
 
-## Free tools
+- `Q` 结构线 · `W` 缺口线 · `V` 趋势线
+- 同品种跨周期同步，画一次全图可见
+- 价格穿越时声音提醒，不弹窗、不挡图
 
-I give away free versions of my tools. To get one, open a trading account through my Introducing Broker links — after verification, I'll send you the tool file. It's a simple deal: you get a free tool, I earn a small rebate from the broker when you trade.
+[[Notes/Tools|查看工具与功能 →]]
 
-## Latest notes
+## 免费领取
 
-- *Nothing published yet — check back soon.*
+通过我的 Exness 邀请链接注册并完成验证，可以免费领取精简版 .ex5。不需要先入金。
+
+[[Notes/Free Tool|查看领取流程 →]] · [[Notes/Brokers|Exness 注册说明 →]]
+
+## 关于我
+
+价格行为交易者 / MQL5 开发者，目前在 MQL5 Market 上架了 Price Action Draw Tool。
+
+[[Notes/About|了解更多 →]]
+
+## 风险提示
+
+> [!warning] 风险提示
+> 差价合约与保证金交易具有高风险，可能损失全部本金。本站内容仅为个人经验分享，不构成投资建议。
