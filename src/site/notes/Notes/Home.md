@@ -1,6 +1,5 @@
 ---
 title: Trading IP
-permalink: /
 dg-publish: true
 dg-home: true
 dgShowInlineTitle: false
@@ -23,6 +22,15 @@ tags:
 - 价格穿越时声音提醒，不弹窗、不挡图
 
 [[Notes/Tools|查看工具与功能 →]]
+
+## 交易笔记
+
+把交易里真正有用的东西写下来，不是收集技巧，是自己每天在用的。
+
+- [[Notes/Cost of Trading|决定盈亏的不是技术，是两笔没人愿意算的账]]
+- [[Notes/Verify a Trader|判断一个交易员真假，我只看四个数字]]
+
+[[Notes/Trading Notes|查看全部交易笔记 →]]
 
 ## 免费领取
 
