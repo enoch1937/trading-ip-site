@@ -2,7 +2,6 @@
 {"dg-publish":true,"dg-permalink":"/verify-a-trader/","permalink":"/verify-a-trader/","title":"判断一个交易员真假，我只看四个数字","tags":["trading-note","risk"],"dg-note-properties":{"title":"判断一个交易员真假，我只看四个数字","dgShowInlineTitle":false,"tags":["trading-note","risk"]}}
 ---
 
-
 # 判断一个交易员真假，我只看四个数字
 
 上周有人私信我，发来一张三个月的净值曲线，45 度向上，问我能不能跟。
@@ -102,11 +101,17 @@
 
 我能做的只有一件事：把记录放在一个我改不了的地方，包括难看的月份。你可以自己去查，不用私信我，也不用我同意。
 
+👉 **[我的 Followme 主页](https://www.followme.com/u/1090968)**
+
+账户历史、每一笔成交、每一天的净值都在上面。亏的月份也在，没有删。
+
+看完再去对前面四个数字。对不上，就别信我。
+
 这也是我做这个站点的原因——工具、方法、记录放在一个自己的地方，而不是散落在各个平台，靠一张图说话。
 
-- [[Notes/About\|关于我]]
-- [[Notes/Tools\|我的 MT5 工具]]
-- [[Notes/Cost of Trading\|另一笔账：你每年交给市场的钱]]
+- [[Notes/About|关于我]]
+- [[Notes/Tools|我的 MT5 工具]]
+- [[Notes/Cost of Trading|另一笔账：你每年交给市场的钱]]
 
 > [!warning] 风险提示
 > 差价合约与保证金交易具有高风险，可能损失全部本金。本文为个人经验分享，不构成投资建议，也不构成任何收益承诺。历史业绩不代表未来表现。
