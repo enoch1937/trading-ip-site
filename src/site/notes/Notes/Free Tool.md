@@ -1,11 +1,7 @@
 ---
-title: 免费领取 Price Action Draw Tool
-dg-publish: true
-permalink: /free-tool/
-dgShowInlineTitle: false
-tags:
-  - free-tool
+{"dg-publish":true,"dg-permalink":"/free-tool/","permalink":"/free-tool/","title":"免费领取 Price Action Draw Tool","tags":["free-tool"],"dg-note-properties":{"title":"免费领取 Price Action Draw Tool","dgShowInlineTitle":false,"tags":["free-tool"]}}
 ---
+
 
 # 免费领取精简版
 

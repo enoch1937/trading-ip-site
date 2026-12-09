@@ -1,11 +1,7 @@
 ---
-title: 关于我
-dg-publish: true
-permalink: /about/
-dgShowInlineTitle: false
-tags:
-  - about
+{"dg-publish":true,"dg-permalink":"/about/","permalink":"/about/","title":"关于我","tags":["about"],"dg-note-properties":{"title":"关于我","dgShowInlineTitle":false,"tags":["about"]}}
 ---
+
 
 # 关于我
 
@@ -29,7 +25,7 @@ tags:
 
 - MQL5：[Xuan Bin Wu / Enoch-1937](https://www.mql5.com/en/users/enoch-1937)
 - MQL5 Market：[Price Action Draw Tool](https://www.mql5.com/en/market/product/215237)
-- 免费工具领取：[[Notes/Free Tool|领取流程]]
+- 免费工具领取：[[Notes/Free Tool\|领取流程]]
 
 > [!warning] 说明
 > 我不提供带单、代客理财或收益承诺。所有内容仅为个人经验分享，不构成投资建议。

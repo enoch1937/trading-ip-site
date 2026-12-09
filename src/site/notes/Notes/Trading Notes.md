@@ -1,12 +1,7 @@
 ---
-title: 交易笔记
-dg-publish: true
-dg-permalink: /trading-notes/
-dgShowInlineTitle: false
-tags:
-  - trading-note
-  - index
+{"dg-publish":true,"dg-permalink":"/trading-notes/","permalink":"/trading-notes/","title":"交易笔记","tags":["trading-note","index"],"dg-note-properties":{"title":"交易笔记","dgShowInlineTitle":false,"tags":["trading-note","index"]}}
 ---
+
 
 # 交易笔记
 
@@ -24,13 +19,13 @@ tags:
 
 **成本**
 
-[[Notes/Cost of Trading|决定盈亏的不是技术，是两笔没人愿意算的账 →]]
+[[Notes/Cost of Trading\|决定盈亏的不是技术，是两笔没人愿意算的账 →]]
 
 一个 2 万美元的账户，一年光交易成本就能交掉一万多美元。这篇把点差、佣金、滑点拆开算给你看，也给了自己测平台的方法。
 
 **验证**
 
-[[Notes/Verify a Trader|判断一个交易员真假，我只看四个数字 →]]
+[[Notes/Verify a Trader\|判断一个交易员真假，我只看四个数字 →]]
 
 为什么截图不能信、马丁格尔怎么一眼看穿、五个维度的筛选表。看完你能自己筛掉 90% 的坑。
 
@@ -45,9 +40,9 @@ tags:
 
 ## 相关
 
-- [[Notes/Tools|Price Action Draw Tool —— 我的 MT5 画线工具]]
-- [[Notes/Brokers|经纪商与开户]]
-- [[Notes/About|关于我]]
+- [[Notes/Tools\|Price Action Draw Tool —— 我的 MT5 画线工具]]
+- [[Notes/Brokers\|经纪商与开户]]
+- [[Notes/About\|关于我]]
 
 > [!warning] 风险提示
 > 本站内容仅为个人经验分享，不构成投资建议。差价合约与保证金交易具有高风险，可能损失全部本金。

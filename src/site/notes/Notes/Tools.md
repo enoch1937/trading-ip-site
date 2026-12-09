@@ -1,17 +1,13 @@
 ---
-title: Price Action Draw Tool
-dg-publish: true
-permalink: /tools/
-dgShowInlineTitle: false
-tags:
-  - tools
+{"dg-publish":true,"dg-permalink":"/tools/","permalink":"/tools/","title":"Price Action Draw Tool","tags":["tools"],"dg-note-properties":{"title":"Price Action Draw Tool","dgShowInlineTitle":false,"tags":["tools"]}}
 ---
+
 
 # Price Action Draw Tool
 
 为价格行为交易者做的 MT5 画线工具。把最常用的三种线交给键盘：**Q / W / V**，手不离键盘完成画线。
 
-![输入参数面板：颜色、快捷键、同步和报警都可以配置](/img/user/_attachments/draw-tool-screen.jpg)
+![draw-tool-screen.jpg](/img/user/_attachments/draw-tool-screen.jpg)
 
 ## 为什么做这个工具
 
@@ -64,7 +60,7 @@ tags:
 
 免费版保留核心画线（`Q` / `W` / `V` / `E` / `Z`）和跨周期同步，**授权码绑定你的 MT5 账号**；穿越声音报警、延迟复盘提醒属于完整版功能。
 
-[[Notes/Free Tool|查看领取流程 →]] · [[Notes/Brokers|Exness 注册说明 →]]
+[[Notes/Free Tool\|查看领取流程 →]] · [[Notes/Brokers\|Exness 注册说明 →]]
 
 ## 适合谁
 

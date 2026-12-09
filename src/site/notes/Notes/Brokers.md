@@ -1,11 +1,7 @@
 ---
-title: 经纪商与开户
-dg-publish: true
-permalink: /brokers/
-dgShowInlineTitle: false
-tags:
-  - brokers
+{"dg-publish":true,"dg-permalink":"/brokers/","permalink":"/brokers/","title":"经纪商与开户","tags":["brokers"],"dg-note-properties":{"title":"经纪商与开户","dgShowInlineTitle":false,"tags":["brokers"]}}
 ---
+
 
 # 经纪商与开户
 
@@ -33,7 +29,7 @@ tags:
 2. 完成邮箱 / 手机注册和身份验证（KYC）
 3. 开设一个 MT5 账户（标准账户或零点账户都可以）
 4. 记下你的 **MT5 账号**（通常是 8 位以上数字）
-5. 回到 [[Notes/Free Tool|免费领取页面]]，填写账号并提交
+5. 回到 [[Notes/Free Tool\|免费领取页面]]，填写账号并提交
 
 > [!info] 需要先入金吗？
 > 提交领取申请不需要先入金。是否入金、入金多少，请根据你自己的资金情况和风险承受能力决定；只有真实交易才会产生 IB 返佣。

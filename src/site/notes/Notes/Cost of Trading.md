@@ -1,12 +1,7 @@
 ---
-title: 决定盈亏的不是技术，是两笔没人愿意算的账
-dg-publish: true
-dg-permalink: /cost-of-trading/
-dgShowInlineTitle: false
-tags:
-  - trading-note
-  - cost
+{"dg-publish":true,"dg-permalink":"/cost-of-trading/","permalink":"/cost-of-trading/","title":"决定盈亏的不是技术，是两笔没人愿意算的账","tags":["trading-note","cost"],"dg-note-properties":{"title":"决定盈亏的不是技术，是两笔没人愿意算的账","dgShowInlineTitle":false,"tags":["trading-note","cost"]}}
 ---
+
 
 # 决定盈亏的不是技术，是两笔没人愿意算的账
 
@@ -133,9 +128,9 @@ A 和 C 之间，一年差 10,625 美元。
 
 如果你正好在算自己账户的成本，我可以把成本测算表的思路整理出来。也可以先看看我在用的工具和经纪商说明。
 
-- [[Notes/Tools|我的 MT5 工具]]
-- [[Notes/Brokers|经纪商与开户说明]]
-- [[Notes/Free Tool|免费领取精简版]]
+- [[Notes/Tools\|我的 MT5 工具]]
+- [[Notes/Brokers\|经纪商与开户说明]]
+- [[Notes/Free Tool\|免费领取精简版]]
 
 市场不缺高手，缺的是愿意把账算清楚的人。
 
