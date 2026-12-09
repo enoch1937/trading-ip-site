@@ -2,9 +2,10 @@
 {"dg-publish":true,"dg-permalink":"/about/","permalink":"/about/","title":"关于我","tags":["about"],"dg-note-properties":{"title":"关于我","dgShowInlineTitle":false,"tags":["about"]}}
 ---
 
+
 # 关于我
 
-我是 **Xuan Bin Wu（Enoch）**，一名价格行为交易者、MQL5 开发者。
+我是 Enoch，一名价格行为交易者、MQL5 开发者。
 
 ## 我在做什么
 
@@ -25,7 +26,7 @@
 - MQL5：[Xuan Bin Wu / Enoch-1937](https://www.mql5.com/en/users/enoch-1937)
 - MQL5 Market：[Price Action Draw Tool](https://www.mql5.com/en/market/product/215237)
 - Followme（公开交易记录）：[followme.com/u/1090968](https://www.followme.com/u/1090968)
-- 免费工具领取：[[Notes/Free Tool|领取流程]]
+- 免费工具领取：[[Notes/Free Tool\|领取流程]]
 
 > [!warning] 说明
 > 我不提供带单、代客理财或收益承诺。所有内容仅为个人经验分享，不构成投资建议。
