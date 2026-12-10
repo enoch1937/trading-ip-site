@@ -40,7 +40,7 @@
 
 手机扫码也可以：
 
-![[ic-markets-qr.png]]
+![](/img/user/_attachments/ic-markets-qr.png)
 
 这是 IB / 联盟链接。你通过它注册并交易，我会从经纪商获得返佣；**你的点差、手续费和出入金不会因此增加**。
 
